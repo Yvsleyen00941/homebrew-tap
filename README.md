@@ -13,12 +13,16 @@ brew tap Yvsleyen00941/tap
 ### 🎛️ Cockpit
 Unified daily productivity heads-up display and menu bar workspace dashboard for macOS.
 
+Needs macOS 14 or later. [Website](https://yorben.me/cockpit/)
+
 ```bash
 brew install --cask Yvsleyen00941/tap/cockpit
 ```
 
 ### ❄️ Rime
 Distraction-free minimal PDF reader where only the page is left and the rest of the screen freezes over.
+
+Needs macOS 27 or later. [Website](https://yorben.me/rime/)
 
 ```bash
 brew install --cask Yvsleyen00941/tap/rime
@@ -27,6 +31,8 @@ brew install --cask Yvsleyen00941/tap/rime
 ### 📈 Tape
 A stock ticker in the empty corner beside the Dock: one listing at a time, in its logo's colour.
 
+Needs macOS 26 or later. [Website](https://yorben.me/tape/)
+
 ```bash
 brew install --cask Yvsleyen00941/tap/tape
 ```
@@ -34,12 +40,16 @@ brew install --cask Yvsleyen00941/tap/tape
 ### 💿 Needle
 What's playing, in the empty corner beside the Dock: the cover, and the title in its colour. Tape's other side.
 
+Needs macOS 26 or later. [Website](https://yorben.me/needle/)
+
 ```bash
 brew install --cask Yvsleyen00941/tap/needle
 ```
 
 ### 🧊 Veil
 A focus app: the whole screen freezes over, except the one or two apps you're working in.
+
+Needs macOS 26 or later. [Website](https://yorben.me/veil/)
 
 ```bash
 brew install --cask Yvsleyen00941/tap/veil
