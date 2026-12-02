@@ -38,6 +38,13 @@ What's playing, in the empty corner beside the Dock: the cover, and the title in
 brew install --cask Yvsleyen00941/tap/needle
 ```
 
+### 🧊 Veil
+A focus app: the whole screen freezes over, except the one or two apps you're working in.
+
+```bash
+brew install --cask Yvsleyen00941/tap/veil
+```
+
 ---
 
 🌐 **Website:** [yorben.me](https://yorben.me) · 💻 **GitHub:** [@Yvsleyen00941](https://github.com/Yvsleyen00941)
