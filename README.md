@@ -1,6 +1,6 @@
 # Homebrew Tap for Yorben's Apps
 
-Official Homebrew tap for native macOS applications built with Swift and SwiftUI by [Yorben Vandersleyen](https://yorben.me).
+Official Homebrew tap for Mac apps by [Yorben Vandersleyen](https://yorben.me), most of them native, built with Swift and SwiftUI.
 
 ## Add this Tap
 
@@ -53,6 +53,15 @@ Needs macOS 26 or later. [Website](https://yorben.me/veil/)
 
 ```bash
 brew install --cask Yvsleyen00941/tap/veil
+```
+
+### ⛄ Frostline
+Snow piles up on your windows, and a little red plow comes by to clear it. Also for Windows.
+
+Needs macOS 12 or later. [Website](https://yorben.me/frostline/)
+
+```bash
+brew install --cask Yvsleyen00941/tap/frostline
 ```
 
 ---
