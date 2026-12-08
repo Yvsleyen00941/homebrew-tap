@@ -64,6 +64,15 @@ Needs macOS 12 or later. [Website](https://yorben.me/frostline/)
 brew install --cask Yvsleyen00941/tap/frostline
 ```
 
+### 📚 Hup
+A little study buddy who catches you doomscrolling and smashes the TikTok or Instagram tab shut. Also for Windows.
+
+Needs macOS 12 or later. [Website](https://yorben.me/hup/)
+
+```bash
+brew install --cask Yvsleyen00941/tap/hup
+```
+
 ---
 
 🌐 **Website:** [yorben.me](https://yorben.me) · 💻 **GitHub:** [@Yvsleyen00941](https://github.com/Yvsleyen00941)
