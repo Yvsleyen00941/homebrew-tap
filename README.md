@@ -11,9 +11,9 @@ brew tap Yvsleyen00941/tap
 ## Available Casks
 
 ### 🎛️ Cockpit
-Unified daily productivity heads-up display and menu bar workspace dashboard for macOS.
+Your whole day in one window: calendar, Notion tasks, the mail that needs a reply, music and portfolio around a day dial.
 
-Needs macOS 14 or later. [Website](https://yorben.me/cockpit/)
+Needs macOS 26 or later. [Website](https://yorben.me/cockpit/)
 
 ```bash
 brew install --cask Yvsleyen00941/tap/cockpit
