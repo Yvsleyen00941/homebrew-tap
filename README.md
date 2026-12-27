@@ -46,6 +46,15 @@ Needs macOS 26 or later. [Website](https://yorben.me/needle/)
 brew install --cask Yvsleyen00941/tap/needle
 ```
 
+### 🌊 Selkie
+The edges of the trackpad as sliders: hold right ⌘ and slide for volume and brightness.
+
+Needs macOS 26 or later. [Website](https://yorben.me/selkie/)
+
+```bash
+brew install --cask Yvsleyen00941/tap/selkie
+```
+
 ### 🧊 Veil
 A focus app: the whole screen freezes over, except the one or two apps you're working in.
 
