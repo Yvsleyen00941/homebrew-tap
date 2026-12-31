@@ -46,6 +46,15 @@ Needs macOS 26 or later. [Website](https://yorben.me/needle/)
 brew install --cask Yvsleyen00941/tap/needle
 ```
 
+### 🔥 Ember
+Shows which app is making your Mac hot, or filling its memory, with a short swell of light on that app's window.
+
+Needs macOS 14 or later and Apple silicon. [Website](https://yorben.me/ember/)
+
+```bash
+brew install --cask Yvsleyen00941/tap/ember
+```
+
 ### 🌊 Selkie
 The edges of the trackpad as sliders: hold right ⌘ and slide for volume and brightness.
 
